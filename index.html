@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shem Ojwang | Portfolio</title>
+  <meta name="description" content="Portfolio of Shem Ojwang, Computer Science student and SaaS content writer.">
+
+  <!-- Icons and fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- ============ SIDEBAR: photo, name, title ============ -->
+    <aside class="sidebar">
+      <div class="photo-box">
+        <!-- Put your passport photo in this folder and name it photo.jpg -->
+        <img id="profilePhoto" alt="Photo of Shem Ojwang">
+        <div class="photo-placeholder" id="photoPlaceholder">
+          <i class="fa-solid fa-user"></i>
+          <span>Your passport photo</span>
+        </div>
+      </div>
+
+      <label class="small-btn" for="photoInput">
+        <i class="fa-solid fa-camera"></i> Upload photo
+      </label>
+      <input type="file" id="photoInput" accept="image/*" hidden>
+
+      <h1>Shem Ojwang</h1>
+      <p class="job-title">Technical Assistant &amp; SaaS Content Writer</p>
+
+      <nav class="menu">
+        <a href="#about" data-page="about">About</a>
+        <a href="#skills" data-page="skills">Skills</a>
+        <a href="#experience" data-page="experience">Experience</a>
+        <a href="#education" data-page="education">Education</a>
+        <a href="#certifications" data-page="certifications">Certifications</a>
+        <a href="#projects" data-page="projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="cv-btn" href="cv.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+
+      <button class="small-btn" id="themeToggle" type="button">
+        <i class="fa-solid fa-moon"></i> <span id="themeText">Dark mode</span>
+      </button>
+    </aside>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="content">
+
+      <!-- Summary -->
+      <section id="about" class="page">
+        <h2>About me</h2>
+        <p class="summary">
+          I am a Computer Science diploma student at Kisumu National Polytechnic who also writes
+          SEO-optimized content for software companies. I like taking complex technical ideas
+          and explaining them in simple words that businesses and their customers understand.
+          I build small web, desktop and Python projects, and I currently volunteer at the Social Health
+          Authority customer support desk, helping people register and sort out their accounts.
+        </p>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="page">
+        <h2>Skills</h2>
+
+        <h3>Writing and content</h3>
+        <ul class="tags">
+          <li>SaaS blog writing</li>
+          <li>SEO writing</li>
+          <li>Technical writing</li>
+          <li>Keyword research</li>
+          <li>Editing and proofreading</li>
+        </ul>
+
+        <h3>Technical</h3>
+        <ul class="tags">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>VB.NET</li>
+          <li>SQL Server</li>
+          <li>Networking basics</li>
+        </ul>
+
+        <h3>Professional</h3>
+        <ul class="tags">
+          <li>Customer support</li>
+          <li>Problem solving</li>
+          <li>Clear communication</li>
+          <li>Working with admin platforms</li>
+        </ul>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="page">
+        <h2>Professional experience</h2>
+
+        <div class="timeline">
+          <article class="entry">
+            <h3>Customer Support Volunteer</h3>
+            <p class="meta">Social Health Authority &middot; 60-day volunteer period</p>
+            <ul>
+              <li>Helped customers register and check their account status.</li>
+              <li>Created PRNs so customers could clear their balances.</li>
+              <li>Updated account statuses using admin, provider-assisted and customer-facing platforms.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <h3>SaaS Content Writer</h3>
+            <p class="meta">BoldDesk (Syncfusion) &middot; ADD YOUR DATES HERE</p>
+            <ul>
+              <li>Wrote SEO-optimized blog posts about customer support software.</li>
+              <li>Turned technical topics into easy-to-read copy for businesses and their customers.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="page">
+        <h2>Education</h2>
+
+        <div class="timeline">
+          <article class="entry">
+            <h3>Diploma in Computer Science (CDACC Level 6)</h3>
+            <p class="meta">Kisumu National Polytechnic &middot; ADD YOUR YEARS HERE</p>
+            <p>Units include Mathematics for Computer Science, Networking and Distributed Systems,
+              Artificial Intelligence, Web Design, and Develop an Information System.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Certifications (each one has a hidden image shown by the eye button) -->
+      <section id="certifications" class="page">
+        <h2>Certifications</h2>
+
+        <article class="item">
+          <div class="item-top">
+            <div>
+              <h3>Certification name 1</h3>
+              <p class="meta">Issuing organization &middot; Year</p>
+            </div>
+            <button class="eye-btn" type="button" aria-expanded="false" aria-label="Show certificate image">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <div class="item-image">
+            <span>Certificate image placeholder</span>
+            <img src="images/certificate-1.jpg" alt="Certificate 1" onerror="this.style.display='none'">
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <div>
+              <h3>Certification name 2</h3>
+              <p class="meta">Issuing organization &middot; Year</p>
+            </div>
+            <button class="eye-btn" type="button" aria-expanded="false" aria-label="Show certificate image">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <div class="item-image">
+            <span>Certificate image placeholder</span>
+            <img src="images/certificate-2.jpg" alt="Certificate 2" onerror="this.style.display='none'">
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <div>
+              <h3>Certification name 3</h3>
+              <p class="meta">Issuing organization &middot; Year</p>
+            </div>
+            <button class="eye-btn" type="button" aria-expanded="false" aria-label="Show certificate image">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <div class="item-image">
+            <span>Certificate image placeholder</span>
+            <img src="images/certificate-3.jpg" alt="Certificate 3" onerror="this.style.display='none'">
+          </div>
+        </article>
+      </section>
+
+      <!-- Projects (also with hidden screenshots) -->
+      <section id="projects" class="page">
+        <h2>Projects</h2>
+
+        <article class="item">
+          <div class="item-top">
+            <div>
+              <h3>Smart Library System</h3>
+              <p class="meta">VB.NET &middot; SQL Server</p>
+            </div>
+            <button class="eye-btn" type="button" aria-expanded="false" aria-label="Show project image">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <p>A Windows desktop app for managing books, members and borrowing in a library.</p>
+          <div class="item-image">
+            <span>Project screenshot placeholder</span>
+            <img src="images/project-library.jpg" alt="Smart Library System screenshot" onerror="this.style.display='none'">
+          </div>
+          <a class="link" href="#" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <div>
+              <h3>Destro Pharmacy Information System</h3>
+              <p class="meta">VB.NET &middot; SQL Server</p>
+            </div>
+            <button class="eye-btn" type="button" aria-expanded="false" aria-label="Show project image">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <p>A desktop information system that helps a pharmacy keep track of its records.</p>
+          <div class="item-image">
+            <span>Project screenshot placeholder</span>
+            <img src="images/project-pharmacy.jpg" alt="Destro Pharmacy screenshot" onerror="this.style.display='none'">
+          </div>
+          <a class="link" href="#" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <div>
+              <h3>Student Performance Prediction</h3>
+              <p class="meta">Python &middot; Linear Regression</p>
+            </div>
+            <button class="eye-btn" type="button" aria-expanded="false" aria-label="Show project image">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <p>A Python program that predicts a student's exam score from the hours they study.</p>
+          <div class="item-image">
+            <span>Project screenshot placeholder</span>
+            <img src="images/project-prediction.jpg" alt="Student Performance Prediction screenshot" onerror="this.style.display='none'">
+          </div>
+          <a class="link" href="#" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+
+        <article class="item">
+          <div class="item-top">
+            <div>
+              <h3>Staff Motivation System</h3>
+              <p class="meta">Python</p>
+            </div>
+            <button class="eye-btn" type="button" aria-expanded="false" aria-label="Show project image">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <p>A Python system built for UZALENDO CREATIONS to manage staff motivation.</p>
+          <div class="item-image">
+            <span>Project screenshot placeholder</span>
+            <img src="images/project-uzalendo.jpg" alt="Staff Motivation System screenshot" onerror="this.style.display='none'">
+          </div>
+          <a class="link" href="#" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ============ CONTACT (bottom of the page) ============ -->
+  <footer id="contact">
+    <h2>Let's talk</h2>
+    <p>Reach out for writing work, internships or a project collaboration.</p>
+
+    <ul class="contact-info">
+      <li><i class="fa-solid fa-envelope"></i> <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+      <li><i class="fa-solid fa-phone"></i> <a href="tel:+254700000000">+254 700 000 000</a></li>
+      <li><i class="fa-solid fa-location-dot"></i> Kisumu, Kenya</li>
+    </ul>
+
+    <!-- Replace each # with your real profile link -->
+    <ul class="social">
+      <li><a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+      <li><a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+      <li><a href="#" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a></li>
+      <li><a href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></li>
+      <li><a href="mailto:youremail@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+    </ul>
+
+    <p class="copyright">&copy; <span id="year"></span> Shem Ojwang</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
